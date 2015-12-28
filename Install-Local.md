@@ -69,3 +69,25 @@ After this, you can run
 `grunt serve`
 
 to build and run the project. Since _watch_ is being used, any changes on the app will result on the automatic build and reload of the project.
+
+## DB: Json-server
+
+To test the communication to a repository, there is a file in the folder **json-server** called db.json with the json objects that are going to be served to the app. Json-server can be installed for this purpose.
+
+To install json-server globally run
+
+`npm install json-server -g`
+
+Move to the **json-server** folder type the following command to start the server
+
+`json-server --watch db.json`
+
+This should start up the server on port 3000. The data can be access using the following url's
+
+    http://localhost:3000/
+    http://localhost:3000/dishes
+    http://localhost:3000/promotions
+    http://localhost:3000/leadership
+    http://localhost:3000/feedback
+
+Shut down the server by typing **ctrl-C** in the terminal window
