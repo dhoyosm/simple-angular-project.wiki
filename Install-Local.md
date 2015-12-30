@@ -70,6 +70,37 @@ After this, you can run
 
 to build and run the project. Since _watch_ is being used, any changes on the app will result on the automatic build and reload of the project.
 
+## Unit Testing
+
+Test configurations are set on the file _karma.conf.js_ found on the _test_ folder
+
+Unit tests are located at _test/controllers_
+
+Setting up Jasmine
+
+    npm install jasmine-core --save-dev
+
+Setting up Karma
+
+    npm install karma-cli -g
+
+Setting up karma-jasmine plugin to use them together
+
+    npm install karma-jasmine --save-dev
+
+Setting up PhantomJS and Karma for Chrome to run tests (other browsers need different launchers)
+
+    npm install phantomjs karma-phantomjs-launcher karma-chrome-launcher --save-dev
+
+Installing ngMock for Angular mocks
+
+    bower install angular-mocks -S
+
+To start the tests, from the _test_ folder run
+
+    karma start karma.conf.js
+
+
 ## DB: Json-server
 
 To test the communication to a repository, there is a file in the folder **json-server** called db.json with the json objects that are going to be served to the app. Json-server can be installed for this purpose.
