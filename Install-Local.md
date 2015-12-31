@@ -100,6 +100,20 @@ To start the tests, from the _test_ folder run
 
     karma start karma.conf.js
 
+## E2E Test Environment
+
+Set up the protractor tool globally for use in e2e testing, it also installs webdriver-manager
+
+     npm install protractor -g
+
+Then, update your web drivers by typing:
+
+    webdriver-manager update
+
+Start server with
+
+    gulp watch
+
 
 ## DB: Json-server
 
